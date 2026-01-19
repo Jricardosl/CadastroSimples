@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário de Cadastro</title>
+</head>
+<body>
+
+    <h1>Cadastro de Usuário</h1>
+
+    <form action="#" method="post">
+
+        <!-- Campo Nome -->
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <!-- Campo E-mail -->
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <!-- Campo Senha -->
+        <label for="senha">Senha:</label><br>
+        <input type="password" id="senha" name="senha" required><br><br>
+
+        <!-- Campo Seleção -->
+        <label for="pais">País:</label><br>
+        <select id="pais" name="pais">
+            <option value="">Selecione um país</option>
+            <option value="br">Brasil</option>
+            <option value="pt">Portugal</option>
+            <option value="us">Estados Unidos</option>
+            <option value="ca">Canadá</option>
+        </select><br><br>
+
+        <!-- Campo Mensagem -->
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="4" cols="40"></textarea><br><br>
+
+        <!-- Botões -->
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+
+    </form>
+
+</body>
+</html>
